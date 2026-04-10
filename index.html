@@ -122,7 +122,7 @@
                         A streamlined, interactive tool designed for <strong>anyone</strong> looking to quickly navigate math standards. Easily explore skill progressions and connect directly to high-quality instructional resources.
                     </p>
                     
-                    <div class="grid md:grid-cols-3 gap-6 text-left mb-8">
+                    <div class="grid md:grid-cols-2 gap-6 text-left mb-8">
                         <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
                             <i class="fa-solid fa-magnifying-glass text-teal-500 text-2xl mb-3"></i>
                             <h3 class="font-bold text-slate-800 mb-2">Search instantly</h3>
@@ -132,11 +132,6 @@
                             <i class="fa-solid fa-link text-indigo-500 text-2xl mb-3"></i>
                             <h3 class="font-bold text-slate-800 mb-2">Direct Resources</h3>
                             <p class="text-sm text-slate-600">Every standard links directly to Education.com worksheets and Illustrative Mathematics tasks.</p>
-                        </div>
-                        <div class="bg-slate-50 rounded-xl p-6 border border-slate-100">
-                            <i class="fa-solid fa-chart-line text-emerald-500 text-2xl mb-3"></i>
-                            <h3 class="font-bold text-slate-800 mb-2">Track Progression</h3>
-                            <p class="text-sm text-slate-600">Understand the foundational skills required before moving to applied and advanced concepts.</p>
                         </div>
                     </div>
 
@@ -1459,14 +1454,6 @@ http://tasks.illustrativemathematics.org/content-standards/8/SP/A/4
                 if (domainBtn) {
                     domainBtn.classList.add('text-indigo-800', 'font-bold');
                     domainBtn.classList.remove('text-slate-700');
-                    
-                    // Expand it automatically
-                    const list = document.getElementById(`list-${safeDomainId}`);
-                    const icon = document.getElementById(`icon-${safeDomainId}`);
-                    if (list && list.classList.contains('hidden')) {
-                        list.classList.remove('hidden');
-                        icon.classList.add('rotate-180');
-                    }
                 }
                 
                 // Highlight specific grade node
